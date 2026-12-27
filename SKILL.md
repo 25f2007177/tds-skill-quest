@@ -11,7 +11,7 @@ Use this skill to find moments in official IIT Madras Tools in Data Science vide
 
 The search API will be hosted at:
 
-https://YOUR-RENDER-SERVICE.onrender.com
+https://tds-skill-quest.onrender.com
 
 Send a GET request to:
 
